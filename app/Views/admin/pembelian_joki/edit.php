@@ -1,0 +1,86 @@
+<?php $this->extend('admin/template'); ?>
+<?= $this->section('content') ?>
+
+<div class="relative bg-background">
+    <div class="container grid grid-cols-8 gap-8 pt-8 sm:pt-16">
+        <?= view('partials/aside-admin') ?>
+        <div class="col-span-8 sm:col-span-7 sm:col-start-2 md:col-span-7 md:col-start-3">
+            <div>
+                <div><a class="inline-flex items-center justify-center whitespace-nowrap transition-all rounded-lg shadow-sm text-sm font-medium ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 border border-border/50 bg-transparent hover:bg-accent/75 hover:text-accent-foreground h-8 rounded-lg px-4 pl-3 inline-flex items-center gap-x-2" type="button" href="<?= base_url('id-id/admin/dashboard/pembelian-joki') ?>" style="outline: none;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" class="h-4 w-4">
+                            <path fill-rule="evenodd" d="M17 10a.75.75 0 01-.75.75H5.612l4.158 3.96a.75.75 0 11-1.04 1.08l-5.5-5.25a.75.75 0 010-1.08l5.5-5.25a.75.75 0 111.04 1.08L5.612 9.25H16.25A.75.75 0 0117 10z" clip-rule="evenodd"></path>
+                        </svg><span>Kembali</span></a></div>
+                <div class="pb-16 pt-8 sm:pb-24">
+                    <div class="max-w-3xl space-y-8 divide-y divide-border">
+                        <div class="space-y-8 divide-y divide-border">
+                            <div class="space-y-6">
+                                <div>
+                                    <h3 class="text-base font-semibold leading-6 text-foreground">Edit Pembelian Joki #<?= $pembelian['order_id'] ?></h3>
+                                </div>
+                                <form id="formEdit" class="grid grid-cols-2 gap-4" action="<?= base_url('id-id/admin/dashboard/pembelian-joki/update/' . $pembelian['id']) ?>" method="post" enctype="multipart/form-data">
+                                    <div class="col-span-2"><label for="note" class="block text-xs font-medium text-foreground pb-2">Note</label>
+                                        <div class="flex flex-col items-start">
+                                            <textarea class="w-full rounded-md border-0 bg-input p-2 text-xs text-foreground accent-background ring-0 placeholder:text-xs placeholder:text-muted-foreground focus:border-transparent focus:ring-transparent" rows="5" name="note" id="note"><?= $pembelian['note'] ?></textarea>
+                                        </div>
+                                        <span class="text-xs text-destructive" id="noteErr"></span>
+                                    </div>
+                                    <div class="col-span-2"><label for="status_pembayaran" class="block text-xs font-medium text-foreground pb-2">Status Pembayaran</label>
+                                        <div class="flex flex-col items-start">
+                                            <select class="relative block w-full appearance-none rounded-lg border border-border bg-input px-3 py-2 text-xs text-foreground placeholder-muted-foreground focus:z-10 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary disabled:cursor-not-allowed disabled:opacity-75 !rounded-md" name="status_pembayaran" id="status_pembayaran">
+                                                <option value="Unpaid">Unpaid</option>
+                                                <option value="Paid">Paid</option>
+                                            </select>
+                                        </div>
+                                        <span class="text-xs text-destructive" id="pembayaranErr"></span>
+                                    </div>
+                                    <div class="col-span-2"><label for="status_pembelian" class="block text-xs font-medium text-foreground pb-2">Status Pembayaran</label>
+                                        <div class="flex flex-col items-start">
+                                            <select class="relative block w-full appearance-none rounded-lg border border-border bg-input px-3 py-2 text-xs text-foreground placeholder-muted-foreground focus:z-10 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary disabled:cursor-not-allowed disabled:opacity-75 !rounded-md" name="status_pembelian" id="status_pembelian">
+                                                <option value="Sukses">Sukses</option>
+                                                <option value="Proses">Proses</option>
+                                                <option value="Gagal">Gagal</option>
+                                            </select>
+                                        </div>
+                                        <span class="text-xs text-destructive" id="pembelianErr"></span>
+                                    </div>
+                                    <div class="">
+                                        <button class="inline-flex items-center justify-center whitespace-nowrap transition-all rounded-lg shadow-sm text-sm font-medium ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 bg-primary text-primary-foreground hover:bg-primary/90 h-8 rounded-lg px-4 bg-button-gradient-theme bg-size-200 bg-pos-0 duration-500 before:animate-rainbow hover:bg-pos-100" type="submit">Simpan</button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+                    const profilForm = document.getElementById("formEdit");
+                    if (profilForm) {
+                        profilForm.addEventListener("submit", function(e) {
+                            let hasError = false;
+                            const note = profilForm.querySelector('[name="note"]');
+                            const pembayaran = profilForm.querySelector('[name="status_pembayaran"]');
+                            const pembelian = profilForm.querySelector('[name="status_pembelian"]');
+
+                            if (!note.value.trim()) {
+                                document.getElementById('noteErr').textContent = 'Note adalah field yang wajib di isi';
+                                hasError = true;
+                            }
+                            if (!pembayaran.value.trim()) {
+                                document.getElementById('pembayaranErr').textContent = 'Status pembayaran adalah field yang wajib di isi';
+                                hasError = true;
+                            }
+                            if (!pembelian.value.trim()) {
+                                document.getElementById('pembelianErr').textContent = 'Status Pembelia adalah field yang wajib di isi';
+                                hasError = true;
+                            }
+
+                            if (hasError) e.preventDefault();
+                        });
+                    }
+                }
+    </script>
+
+    <?= $this->endSection(); ?>

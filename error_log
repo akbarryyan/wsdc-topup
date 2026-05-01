@@ -1,0 +1,879 @@
+[05-Mar-2026 07:30:07 UTC] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.0.2". You are running 7.4.33. in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(25): require()
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/preload.php(82): require('/home/kvwgqgev/...')
+#6 /home/kvwgqgev/topup in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/platform_check.php on line 22
+[05-Mar-2026 07:30:12 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/app/Config/Paths.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/index.php on line 13
+[05-Mar-2026 07:30:12 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/app/Config/Paths.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/index.php on line 13
+[05-Mar-2026 07:30:12 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/app/Config/Paths.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/index.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/index.php on line 13
+[05-Mar-2026 07:30:53 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:30:53 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:30:53 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:30:54 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:30:54 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:30:54 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:30:55 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:30:55 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:30:55 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:30:55 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:30:55 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:30:55 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:30:55 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:30:55 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:30:55 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:30:56 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:30:56 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:30:56 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:30:56 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:30:56 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:30:56 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:30:56 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:30:56 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:30:56 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:30:57 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:30:57 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:30:57 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:30:57 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:30:57 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:30:57 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:30:57 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:30:57 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:30:57 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:30:58 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:30:58 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:30:58 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:00 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:00 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:00 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:01 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:01 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:01 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:01 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:01 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:01 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:02 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:02 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:02 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:02 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:02 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:02 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:03 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:03 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:03 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:03 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:03 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:03 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:03 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:03 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:03 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:04 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:04 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:04 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:04 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:04 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:04 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:06 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:06 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:06 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:06 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:06 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:06 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:06 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:06 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:06 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:06 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:06 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:06 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:06 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:06 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:06 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:07 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:07 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:07 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:07 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:07 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:07 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:07 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:07 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:07 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:08 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:08 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:08 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:09 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:09 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:09 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:10 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:10 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:10 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:10 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:10 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:10 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:10 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:10 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:10 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:10 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:10 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:10 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:10 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:10 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:10 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:11 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:11 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:11 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:11 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:11 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:11 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:11 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:11 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:11 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:11 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:11 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:11 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:12 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:12 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:12 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:12 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:12 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:12 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:12 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:12 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:12 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:12 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:12 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:12 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:13 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:13 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:13 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:13 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:13 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:13 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:13 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:13 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:13 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:14 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:14 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:14 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:14 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:14 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:14 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:14 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:14 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:14 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:15 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:15 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:15 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:15 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:15 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:15 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:15 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:15 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:15 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:16 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:16 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:16 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:16 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:16 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:16 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:16 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:16 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:16 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:17 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:17 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:17 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:17 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:17 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:17 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:18 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:18 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:18 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:18 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:18 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:18 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:19 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:19 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:19 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:19 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:19 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:19 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:19 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:19 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:19 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:20 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:20 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:20 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:20 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:20 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:20 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:20 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:20 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:20 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:21 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:21 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:21 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:21 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:21 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:21 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../beberlei/assert/lib/Assert/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('a4ecaeafb8cfb00...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:21 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../phpseclib/phpseclib/phpseclib/bootstrap.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:21 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../phpseclib/phpseclib/phpseclib/bootstrap.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:21 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../phpseclib/phpseclib/phpseclib/bootstrap.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('decc78cc4436b12...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:22 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../phpseclib/phpseclib/phpseclib/bootstrap.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:22 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../phpseclib/phpseclib/phpseclib/bootstrap.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:22 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../phpseclib/phpseclib/phpseclib/bootstrap.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('decc78cc4436b12...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:22 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../phpseclib/phpseclib/phpseclib/bootstrap.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:22 UTC] PHP Warning:  require(/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../phpseclib/phpseclib/phpseclib/bootstrap.php): Failed to open stream: No such file or directory in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
+[05-Mar-2026 07:31:22 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kvwgqgev/topup.bangirulstore.com/vendor/composer/../phpseclib/phpseclib/phpseclib/bootstrap.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php(45): {closure}('decc78cc4436b12...', '/home/kvwgqgev/...')
+#1 /home/kvwgqgev/topup.bangirulstore.com/vendor/autoload.php(22): ComposerAutoloaderInitd648ee3b65e8d352e12e15817702e7cd::getLoader()
+#2 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(142): include('/home/kvwgqgev/...')
+#3 /home/kvwgqgev/topup.bangirulstore.com/system/Autoloader/Autoloader.php(127): CodeIgniter\Autoloader\Autoloader->loadComposerAutoloader(Object(Config\Modules))
+#4 /home/kvwgqgev/topup.bangirulstore.com/system/bootstrap.php(105): CodeIgniter\Autoloader\Autoloader->initialize(Object(Config\Autoload), Object(Config\Modules))
+#5 /home/kvwgqgev/topup.bangirulstore.com/index.php(18): require('/home/kvwgqgev/...')
+#6 {main}
+  thrown in /home/kvwgqgev/topup.bangirulstore.com/vendor/composer/autoload_real.php on line 41
