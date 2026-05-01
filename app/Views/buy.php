@@ -2628,7 +2628,7 @@ document.addEventListener("DOMContentLoaded", function() {
     initialCountry:"id",
     separateDialCode:true,
     preferredCountries:["id","my","sg","ph"],
-    utilsScript:"https://cdn.jsdelivr.net/npm/intl-tel-input@23.0.11/build/js/utils.js"
+    loadUtils: () => import("https://cdn.jsdelivr.net/npm/intl-tel-input@23.0.11/build/js/utils.js")
   });
 
   function updateWhatsApp() {

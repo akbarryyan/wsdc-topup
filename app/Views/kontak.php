@@ -71,19 +71,6 @@
           </div>
           <div class="flex flex-col gap-y-2"><label for="deskripsi" class="block text-xs font-medium text-foreground">Deskripsi</label><textarea id="deskripsi" class="rounded-md border-0 bg-input p-2 text-xs text-foreground accent-background ring-0 placeholder:text-xs placeholder:text-muted-foreground focus:border-transparent focus:ring-transparent" rows="5" placeholder="Tulis Pesan Kamu..."></textarea><span class="text-xs text-destructive" id="deskripsiErr"></span></div>
         </div>
-        <div class="flex flex-col gap-4">
-          <div style="width: 304px; height: 78px;">
-            <div class="g-recaptcha" data-sitekey="<?= esc($siteKey) ?>"></div>
-          </div>
-          <div class="flex items-center gap-4">
-            <button type="button" class="rounded-lg border p-2.5" id="resetRecapcha"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-refresh-cw h-5 w-5 text-primary">
-                <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"></path>
-                <path d="M21 3v5h-5"></path>
-                <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"></path>
-                <path d="M8 16H3v5"></path>
-              </svg></button><span class="flex-none text-xs">Klik reload jika captcha error/failed.</span>
-          </div>
-        </div>
         <div class="flex items-center gap-x-4"><button class="inline-flex items-center justify-center whitespace-nowrap transition-all rounded-lg shadow-sm text-sm font-medium ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 bg-primary text-primary-foreground hover:bg-primary/90 h-9 px-4 py-2 bg-button-gradient-theme bg-size-200 bg-pos-0 duration-500 before:animate-rainbow hover:bg-pos-100 group relative flex w-full" type="submit"><span class="absolute inset-y-0 left-0 flex items-center pl-3"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" class="h-5 w-5 text-primary transition-colors group-hover:text-primary">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M6 12L3.269 3.126A59.768 59.768 0 0121.485 12 59.77 59.77 0 013.27 20.876L5.999 12zm0 0h7.5"></path>
               </svg></span>Kirim Pesan</button></div>
@@ -103,13 +90,6 @@
         }
       });
 
-      const btnReset = document.getElementById("resetRecapcha");
-      if (btnReset) {
-        btnReset.addEventListener("click", function() {
-          grecaptcha.reset();
-        });
-      }
-
       document.getElementById("contactForm").addEventListener("submit", async function(event) {
         event.preventDefault();
 
@@ -119,7 +99,6 @@
         const whatsapp = document.getElementById("whatsapp").value.trim();
         const deskripsi = document.getElementById("deskripsi").value.trim();
         const invoice = document.getElementById("invoice")?.value.trim();
-        const recaptchaToken = grecaptcha.getResponse();
 
         document.getElementById('tipeErr').textContent = '';
         document.getElementById('nameErr').textContent = '';
@@ -153,11 +132,6 @@
           }
         }
 
-        if (!recaptchaToken) {
-          showToastrJquery('error', 'Harap centang reCAPTCHA terlebih dahulu.');
-          return;
-        }
-
         if (hasError) return;
 
         const formData = new FormData();
@@ -167,7 +141,6 @@
         formData.append("whatsapp", whatsapp);
         formData.append("deskripsi", deskripsi);
         formData.append("invoice", invoice || "");
-        formData.append("g-recaptcha-response", recaptchaToken);
 
         try {
           const response = await fetch("<?= base_url('id-id/contact-us/kirim') ?>", {
@@ -176,7 +149,6 @@
           });
 
           const result = await response.json();
-          grecaptcha.reset();
 
           if (response.ok && result.status) {
             showToastrJquery('success', result.message);
@@ -187,7 +159,6 @@
           }
         } catch (error) {
           showToastrJquery('error', 'Kesalahan server: ' + error.message);
-          grecaptcha.reset();
         }
       });
     });
@@ -204,8 +175,5 @@
       }
     }
   </script>
-
-
-  <script src="https://www.google.com/recaptcha/api.js" async defer></script>
 
   <?= $this->endSection() ?>

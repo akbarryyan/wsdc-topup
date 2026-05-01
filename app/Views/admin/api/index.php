@@ -35,6 +35,18 @@
         </div>
       </div>
       <div class="space-y-4 mt-8">
+        <div class="grid gap-4">
+          <div class="border-murky-600 flex flex-col gap-2 rounded-xl border p-4 md:p-6">
+            <div class="grid grid-cols-2 gap-4 md:grid-cols-4">
+              <div class="col-span-2 flex flex-col gap-2">
+                <div class="text-xs">Cari</div>
+                <div class="flex flex-col items-start">
+                  <input class="relative block w-full appearance-none rounded-lg border border-border bg-input px-3 py-2 text-xs text-foreground placeholder-muted-foreground focus:z-10 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary disabled:cursor-not-allowed disabled:opacity-75 !rounded-md" type="text" placeholder="Search..." id="table-search">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
         <div class="-mx-4 overflow-x-auto ring-1 ring-muted sm:mx-0 sm:rounded-lg">
           <table class="min-w-full divide-y divide-muted" id="history">
             <thead>
@@ -90,6 +102,18 @@
             </tbody>
           </table>
         </div>
+        <nav class="flex items-center justify-between" aria-label="Pagination">
+          <div class="hidden sm:block">
+            <p class="text-sm text-foreground" id="paging-info"></p>
+          </div>
+          <div class="flex flex-1 justify-between sm:justify-end">
+            <button type="button" disabled="" class="hover:bg-murky-700 relative inline-flex items-center rounded-md bg-muted px-4 py-2 text-sm font-semibold text-foreground ring-1 ring-inset ring-transparent focus-visible:outline-offset-0 disabled:cursor-not-allowed disabled:opacity-75" id="prev-button">Sebelumnya</button>
+            <div class="flex items-center justify-center space-x-2">
+              <button type="button" class="relative ml-3 inline-flex h-9 w-9 items-center justify-center rounded-md text-sm font-semibold text-foreground ring-1 ring-inset ring-transparent focus-visible:outline-offset-0 disabled:cursor-not-allowed disabled:opacity-75 hover:bg-primary-400 bg-primary" id="infoPage">1</button>
+            </div>
+            <button type="button" disabled="" class="hover:bg-murky-700 relative ml-3 inline-flex items-center rounded-md bg-muted px-4 py-2 text-sm font-semibold text-foreground ring-1 ring-inset ring-transparent focus-visible:outline-offset-0 disabled:cursor-not-allowed disabled:opacity-75" id="next-button">Selanjutnya</button>
+          </div>
+        </nav>
       </div>
     </div>
   </div>
@@ -103,6 +127,10 @@
     const pagingInfo = document.getElementById("paging-info");
     const infoPage = document.getElementById("infoPage");
     const tbody = document.getElementById("history-body");
+
+    if (!searchInput || !prevBtn || !nextBtn || !pagingInfo || !infoPage || !tbody) {
+      return;
+    }
 
     let currentPage = 0;
     const rowsPerPage = 10;

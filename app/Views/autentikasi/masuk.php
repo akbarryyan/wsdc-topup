@@ -53,21 +53,6 @@
             "id-id/forgot-password"
           ) ?>" style="outline: none;">Lupa kata sandi mu?</a></div>
         </div>
-        <?php if (!empty($captchaEnabled)): ?>
-          <div class="flex w-full gap-1 md:gap-4">
-            <div style="width: 304px; height: 78px;">
-              <div class="g-recaptcha" data-sitekey="<?= esc($siteKey) ?>"></div>
-            </div>
-            <div>
-              <button type="button" class="rounded-lg border border-white/20 p-2.5" id="resetRecapcha"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-refresh-cw size-4 text-primary md:size-5">
-                  <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"></path>
-                  <path d="M21 3v5h-5"></path>
-                  <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"></path>
-                  <path d="M8 16H3v5"></path>
-                </svg></button>
-            </div>
-          </div>
-        <?php endif; ?>
         <div><button class="inline-flex items-center justify-center whitespace-nowrap transition-all rounded-lg shadow-sm text-sm font-medium ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 bg-primary text-primary-foreground hover:bg-primary/90 h-9 px-4 py-2 group relative flex w-full hover:bg-primary/75" type="submit"><span class="absolute inset-y-0 left-0 flex items-center pl-3"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" class="h-5 w-5 text-primary-foreground transition-colors group-hover:text-primary-foreground">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 10.5V6.75a4.5 4.5 0 10-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 002.25-2.25v-6.75a2.25 2.25 0 00-2.25-2.25H6.75a2.25 2.25 0 00-2.25 2.25v6.75a2.25 2.25 0 002.25 2.25z"></path>
               </svg></span>Masuk</button></div>
@@ -138,14 +123,6 @@
 <?php endif; ?>
 
 <script>
-  const btnReset = document.getElementById("resetRecapcha");
-
-  if (btnReset && typeof grecaptcha !== "undefined") {
-    btnReset.addEventListener("click", function() {
-      grecaptcha.reset();
-    });
-  }
-
   document.addEventListener("DOMContentLoaded", function() {
     const username = document.getElementById("username");
     const password = document.getElementById("password");
@@ -166,15 +143,6 @@
         hasFieldError = true;
       }
 
-      if (!hasFieldError && <?= !empty($captchaEnabled) ? "true" : "false" ?>) {
-        const recaptcha = document.querySelector('.g-recaptcha-response');
-        if (!recaptcha || recaptcha.value.trim() === "") {
-          showToastrJquery("error", "Silakan verifikasi captcha.");
-          e.preventDefault();
-          return;
-        }
-      }
-
       if (hasFieldError) {
         e.preventDefault();
       }
@@ -188,7 +156,4 @@
     });
   }
 </script>
-<?php if (!empty($captchaEnabled)): ?>
-  <script src="https://www.google.com/recaptcha/api.js" async defer></script>
-<?php endif; ?>
 <?= $this->endSection() ?>

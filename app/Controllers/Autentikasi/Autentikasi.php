@@ -129,15 +129,10 @@ class Autentikasi extends BaseController
     $settings = $this->getSettingsData();
     $web = $settings;
 
-    $siteKey = getenv("SITE_KEY");
-    $captchaEnabled = ENVIRONMENT !== "development";
-
     $data = [
       "web" => $web,
       "userLogin" => $userLogin,
       "user" => $user,
-      "siteKey" => $siteKey,
-      "captchaEnabled" => $captchaEnabled,
     ];
 
     return view("autentikasi/masuk", $data);
@@ -157,37 +152,6 @@ class Autentikasi extends BaseController
       ENT_QUOTES,
       "UTF-8"
     );
-    if (ENVIRONMENT !== "development") {
-      $recaptchaResponse = $this->request->getPost("g-recaptcha-response");
-      $secretKey = getenv("SECRET_KEY");
-
-      $ch = curl_init();
-      curl_setopt(
-        $ch,
-        CURLOPT_URL,
-        "https://www.google.com/recaptcha/api/siteverify"
-      );
-      curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
-      curl_setopt($ch, CURLOPT_POST, true);
-      curl_setopt($ch, CURLOPT_POSTFIELDS, [
-        "secret" => $secretKey,
-        "response" => $recaptchaResponse,
-      ]);
-      $response = curl_exec($ch);
-      curl_close($ch);
-
-      $responseData = json_decode($response);
-
-      if (!$responseData || !$responseData->success) {
-        session()->setFlashdata(
-          "login_error",
-          "Verifikasi reCAPTCHA gagal. Silakan coba lagi."
-        );
-        return redirect()
-          ->to("id-id/sign-in")
-          ->withInput();
-      }
-    }
 
     $user = $this->userModel->where("username", $data["username"])->first();
 

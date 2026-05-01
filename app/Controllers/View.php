@@ -710,14 +710,11 @@ class View extends BaseController
     $settings = $this->getSettingsData();
     $web = $settings;
 
-    $siteKey = getenv("SITE_KEY");
-
     $data = [
       "web" => $web,
       "userLogin" => $userLogin,
       "user" => $user,
       "kontak" => $kontak,
-      "siteKey" => $siteKey,
     ];
 
     return view("kontak", $data);
@@ -1300,34 +1297,9 @@ class View extends BaseController
       $whatsapp = $this->request->getPost("whatsapp");
       $deskripsi = $this->request->getPost("deskripsi");
       $invoice = $this->request->getPost("invoice");
-      $recaptcha = $this->request->getPost("g-recaptcha-response");
 
       $settings = $this->getSettingsData();
       $adminEmail = $settings["email"];
-
-      $secretKey = getenv("SECRET_KEY");
-      $curl = curl_init();
-      curl_setopt_array($curl, [
-        CURLOPT_URL => "https://www.google.com/recaptcha/api/siteverify",
-        CURLOPT_RETURNTRANSFER => true,
-        CURLOPT_POST => true,
-        CURLOPT_POSTFIELDS => http_build_query([
-          "secret" => $secretKey,
-          "response" => $recaptcha,
-        ]),
-        CURLOPT_SSL_VERIFYPEER => true,
-      ]);
-      $response = curl_exec($curl);
-      curl_close($curl);
-      $responseData = json_decode($response);
-      if (!$responseData || !$responseData->success) {
-        return $this->response
-          ->setJSON([
-            "status" => false,
-            "message" => "Verifikasi reCAPTCHA gagal.",
-          ])
-          ->setStatusCode(400);
-      }
 
       $invoiceBlock =
         $tipe === "Masalah Transaksi" && $invoice

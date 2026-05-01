@@ -17,6 +17,8 @@ class Sistem extends BaseController
 {
     use ResponseTrait;
 
+    private const DIGIFLAZZ_PRICELIST_COOLDOWN = 21600;
+
     protected array $whitelistIPVip = [
         '178.248.73.218'
     ];
@@ -432,8 +434,25 @@ class Sistem extends BaseController
 
     public function getProdukDf()
 {
+    if (!$this->isAdminSession()) {
+        return redirect()->to("/");
+    }
+
+    $cooldown = $this->getDigiflazzPricelistCooldownMessage();
+    if ($cooldown !== null) {
+        session()->setFlashdata("info", $cooldown);
+        return redirect()->to("id-id/admin/dashboard/api-provider");
+    }
+
     $apiProviderModel = new ApiProviderModel();
     $api = $apiProviderModel->where("kode", "DF")->first();
+
+    if (!$api) {
+        session()->setFlashdata("error", "API Provider Digiflazz tidak ditemukan.");
+        return redirect()->to("id-id/admin/dashboard/api-provider");
+    }
+
+    $this->markDigiflazzPricelistSynced();
 
     $username = $api["api_id"];
     $apiKey   = $api["api_key"];
@@ -741,17 +760,26 @@ if ($brandApi === "mobile legends") {
         "Produk Digiflazz berhasil disinkronkan."
     );
 
+    $this->markDigiflazzPricelistSynced();
+
     return redirect()->to("id-id/admin/dashboard/api-provider");
 }
 
    public function crondigi()
 {
+    $cooldown = $this->getDigiflazzPricelistCooldownMessage();
+    if ($cooldown !== null) {
+        return $cooldown;
+    }
+
     $apiProviderModel = new ApiProviderModel();
     $api = $apiProviderModel->where("kode", "DF")->first();
 
     if (!$api) {
         return "API Digiflazz tidak ditemukan";
     }
+
+    $this->markDigiflazzPricelistSynced();
 
     $username = $api["api_id"];
     $apiKey   = $api["api_key"];
@@ -927,8 +955,71 @@ if ($brandApi === "mobile legends") {
 
     }
 
+    $this->markDigiflazzPricelistSynced();
+
     return "Cron Digiflazz selesai dijalankan";
 }
+
+    private function getDigiflazzPricelistCooldownMessage(): ?string
+    {
+        $lastSync = $this->getLastDigiflazzPricelistSync();
+        if ($lastSync === null) {
+            return null;
+        }
+
+        $remaining = (self::DIGIFLAZZ_PRICELIST_COOLDOWN + $lastSync) - time();
+        if ($remaining <= 0) {
+            return null;
+        }
+
+        $hours = intdiv($remaining, 3600);
+        $minutes = (int) ceil(($remaining % 3600) / 60);
+
+        if ($hours > 0) {
+            return "Sync pricelist Digiflazz sedang cooldown. Coba lagi sekitar {$hours} jam {$minutes} menit lagi.";
+        }
+
+        return "Sync pricelist Digiflazz sedang cooldown. Coba lagi sekitar {$minutes} menit lagi.";
+    }
+
+    private function getLastDigiflazzPricelistSync(): ?int
+    {
+        $path = $this->getDigiflazzPricelistSyncPath();
+        if (!is_file($path)) {
+            return null;
+        }
+
+        $data = json_decode((string) @file_get_contents($path), true);
+        $lastSync = (int) ($data['last_sync'] ?? 0);
+
+        return $lastSync > 0 ? $lastSync : null;
+    }
+
+    private function markDigiflazzPricelistSynced(): void
+    {
+        $path = $this->getDigiflazzPricelistSyncPath();
+        $directory = dirname($path);
+
+        if (!is_dir($directory)) {
+            @mkdir($directory, 0755, true);
+        }
+
+        @file_put_contents($path, json_encode([
+            'last_sync' => time(),
+        ]));
+    }
+
+    private function getDigiflazzPricelistSyncPath(): string
+    {
+        return WRITEPATH . 'cache/digiflazz_pricelist_sync.json';
+    }
+
+    private function isAdminSession(): bool
+    {
+        $session = session();
+
+        return $session->has("isLogin") && $session->get("role") === "admin";
+    }
 
     public function callbackDf()
     {
